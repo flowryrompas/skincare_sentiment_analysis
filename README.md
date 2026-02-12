@@ -84,6 +84,7 @@ To ensure the sentiment logic is accurate and the file system is healthy, execut
 ### 3. Launch the Dashboard
 Open the file in Tableau:
 data/results/tableau_final_report.xlsx
+View the dashboard: https://public.tableau.com/app/profile/flowry.rompas/viz/SkincareSentimentAnalysis/Dashboard1
 
 
 ## Key Features
