@@ -1,0 +1,22 @@
+# environment/secret variables
+.env 
+
+# python temporary files
+__pycache__/
+*.pyc
+
+# data files (keep folder structure but not actual data)
+data/raw/*
+data/processed/*
+data/results/*
+
+# exclude Excel and DB files from git, but keep the folder structure
+*.xlsx
+.csv
+.db 
+
+# virtual environment 
+.venv/
+
+# OS specific files
+.DS_Store

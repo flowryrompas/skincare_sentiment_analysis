@@ -1,0 +1,7 @@
+google-api-python-client # youtube API library
+httplib2 # dependency for google-api-python-client
+pandas
+textblob # sentiment analysis library
+nltk
+python-dotenv # security tool 
+openpyxl # for excel export
